@@ -1,0 +1,12 @@
+.git
+**/.DS_Store
+.preview
+*.md
+.github
+deploy
+WEB-INF/local-payments.txt
+WEB-INF/local-admins.txt
+WEB-INF/local-payment-emails.log
+WEB-INF/pinadmin.tsv
+WEB-INF/oes-payment.properties
+WEB-INF/campaign-interest.tsv

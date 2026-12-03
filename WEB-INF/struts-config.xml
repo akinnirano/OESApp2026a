@@ -1,0 +1,4576 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!DOCTYPE struts-config PUBLIC
+          "-//Apache Software Foundation//DTD Struts Configuration 1.3//EN"
+          "http://jakarta.apache.org/struts/dtds/struts-config_1_3.dtd">
+              
+                                                   
+<struts-config>    
+    <form-beans>       
+
+     <form-bean  name="frameworkLoginGForm"  type="com.church.frameworkformbean.FrameworkLoginGeneralForm"/>
+          <form-bean  name="pinform"    type="com.pin.frameworkformbean.PinOriginalForm"/>
+
+     <form-bean  name="frameworkLoginForm"  type="com.hremsoft.frameworkformbean.FrameworkLoginForm"/>
+     <form-bean  name="frameworkLoginStyle"    type="com.hremsoft.negst.FrameworkLoginStyleForm"/>
+     <form-bean  name="numberForm"    type="src.com.frameworkformbean.NumberForm"/>
+     <form-bean  name="event"    type="src.com.frameworkformbean.EventForm"/>
+          <form-bean  name="advert"    type="src.com.frameworkformbean.AdvertForm"/>
+     <form-bean  name="administrator"  type="src.com.frameworkformbean.AdministratorForm"/>
+     <form-bean  name="framework"    type="src.com.frameworkformbean.FrameworkForm"/>
+    <form-bean  name="frameworkEvent"    type="src.com.frameworkformbean.EventForm"/>
+     <form-bean  name="header"    type="src.com.frameworkformbean.HeaderForm"/>
+     <form-bean  name="language"  type="src.com.frameworkformbean.LanguageForm"/>         
+     <form-bean  name="login"    type="src.com.frameworkformbean.LoginForm"/>
+     <form-bean  name="area"    type="src.com.frameworkformbean.AreaForm"/>
+     <form-bean  name="country"    type="src.com.frameworkformbean.CountryForm"/>
+     <form-bean  name="state"    type="src.com.frameworkformbean.StateForm"/>            
+     <form-bean  name="organisation"    type="src.com.frameworkformbean.OrganisationForm"/>     
+     <form-bean  name="page"  type="src.com.frameworkformbean.PageForm"/>
+     <form-bean  name="propertyPicture"    type="src.com.frameworkformbean.PropertyPictureForm"/>
+     <form-bean  name="role"    type="src.com.frameworkformbean.RoleForm"/>
+      <form-bean  name="setting"  type="src.com.frameworkformbean.SettingForm"/>
+     <form-bean  name="status"    type="src.com.frameworkformbean.StatusForm"/>
+     <form-bean  name="style"    type="src.com.frameworkformbean.StyleForm"/>
+     <form-bean  name="suggestion"  type="src.com.frameworkformbean.SuggestionForm"/>
+     <form-bean  name="tab"    type="src.com.frameworkformbean.TabForm"/>
+     <form-bean  name="thirdParty"    type="src.com.frameworkformbean.ThirdPartyForm"/>
+      <form-bean  name="topHeading"  type="src.com.frameworkformbean.TopHeadingForm"/>
+     <form-bean  name="userFormNew1"    type="com.church.frameworkformbean.UserChurchNewForm"/>
+
+     <form-bean  name="userForm1"    type="com.church.frameworkformbean.UserChurchForm"/>
+     <form-bean  name="archive"    type="com.hremsoft.frameworkformbean.ArchiveForm"/>
+      <form-bean  name="exceptionPage"  type="com.hremsoft.frameworkformbean.ExceptionPageForm"/>
+     <form-bean  name="frameworkColorException"    type="com.hremsoft.frameworkformbean.FrameworkColorExceptionForm"/>
+     <form-bean  name="colorForm"    type="com.hremsoft.frameworkformbean.ColorBean"/>
+     <form-bean  name="FileUpload"   type="com.hremsoft.frameworkformbean.UploadForm"/>
+     <form-bean  name="pageSetupForm"   type="com.hremsoft.frameworkformbean.PageSetupForm"/>
+     <form-bean  name="application"   type="com.hremsoft.frameworkformbean.IsbnApplicationTestForm"/>
+      <form-bean  name="isbnForm"   type="com.hremsoft.frameworkformbean.SearchISBNForm"/>
+     <form-bean  name="propertyForm"   type="com.hremsoft.frameworkformbean.SearchPropertyForm"/>
+     <form-bean  name="commercialForm"   type="com.hremsoft.frameworkformbean.SearchCommercialForm"/>
+     <form-bean  name="hotelForm"   type="com.hremsoft.frameworkformbean.SearchHotelForm"/>
+      <form-bean  name="hallForm"   type="com.hremsoft.frameworkformbean.SearchHallForm"/>
+     <form-bean  name="landForm"   type="com.hremsoft.frameworkformbean.SearchLandForm"/>
+     <form-bean  name="agentForm"   type="com.hremsoft.frameworkformbean.SearchAgentForm"/>
+     <form-bean  name="church"   type="com.hremsoft.frameworkformbean.church.ChurchForm"/>
+     <form-bean  name="videoForm"   type="com.hremsoft.frameworkformbean.VideoForm"/>
+          <form-bean  name="staff"   type="com.hremsoft.frameworkformbean.StaffForm"/>
+     <form-bean  name="pin"   type="com.hremsoft.frameworkformbean.PinForm"/>
+     <form-bean  name="account"   type="com.hremsoft.frameworkformbean.AccountForm"/>
+     <form-bean  name="localgovt"   type="com.hremsoft.frameworkformbean.LocalGovernmentForm"/>
+      <form-bean  name="picture"   type="src.com.frameworkformbean.PictureForm"/>
+      <form-bean  name="lessonformlect"   type="com.lesson.frameworkformbean.LessonForm"/>
+          <form-bean  name="lessonform"   type="com.lesson.frameworkformbean.LessonForm"/>
+          <form-bean  name="qform"   type="com.church.frameworkformbean.QuestionForm"/>
+
+    
+    <!-- This is Osun State Application Form Registrations -->
+          <form-bean  name="accountrecordschart"   type="com.hremsoft.formbean.hr.AccountRecordsChartForm"/>
+          <form-bean  name="accountrevenuechart"   type="com.hremsoft.formbean.hr.AccountRevenueChartForm"/>
+          <form-bean  name="assetedit"   type="com.hremsoft.formbean.hr.AssetEditForm"/>
+          <form-bean  name="asset"   type="com.hremsoft.formbean.hr.AssetForm"/>
+          <form-bean  name="charttype"   type="com.hremsoft.formbean.hr.ChartTypeForm"/>
+          <form-bean  name="collateraledit"   type="com.hremsoft.formbean.hr.CollateralEditForm"/>
+          <form-bean  name="collateral"   type="com.hremsoft.formbean.hr.CollateralForm"/>
+          <form-bean  name="deductions"   type="com.hremsoft.formbean.hr.DeductionsForm"/>
+          <form-bean  name="deductionsedit"   type="com.hremsoft.formbean.hr.DeductionsFormEdit"/>
+          <form-bean  name="documenttype"   type="com.hremsoft.formbean.hr.DocumentTypeForm"/>
+          <form-bean  name="earnings"   type="com.hremsoft.formbean.hr.EarningsForm"/>
+          <form-bean  name="earningsedit"   type="com.hremsoft.formbean.hr.EarningsFormEdit"/>
+          <form-bean  name="employee"   type="com.hremsoft.formbean.hr.EmployeeForm"/>
+          <form-bean  name="housingloanedit"   type="com.hremsoft.formbean.hr.HousingLoanEditForm"/>
+          <form-bean  name="housingloan"   type="com.hremsoft.formbean.hr.HousingLoanForm"/>
+          <form-bean  name="joblevel"   type="com.hremsoft.formbean.hr.JobLevelForm"/>
+          <form-bean  name="leaverecord"   type="com.hremsoft.formbean.hr.LeaveRecord"/>
+          <form-bean  name="leaverecordedit"   type="com.hremsoft.formbean.hr.LeaveRecordEditForm"/>
+          <form-bean  name="leaverecord"   type="com.hremsoft.formbean.hr.LeaveRecordForm"/>
+          <form-bean  name="loan"   type="com.hremsoft.formbean.hr.LoanForm"/>
+          <form-bean  name="loanstatus"   type="com.hremsoft.formbean.hr.LoanStatusForm"/>
+          <form-bean  name="loantype"   type="com.hremsoft.formbean.hr.LoanTypeForm"/>
+          <form-bean  name="loantypeedit"   type="com.hremsoft.formbean.hr.LoanTypeEditForm"/>
+          <form-bean  name="nontaxablepaymentsallowances"   type="com.hremsoft.formbean.hr.NonTaxablePaymentsAllowances"/>
+          <form-bean  name="purposeloan"   type="com.hremsoft.formbean.hr.PurposeLoanForm"/>
+          <form-bean  name="staffbiodataedit"   type="com.hremsoft.formbean.hr.StaffBiodataEditForm"/>
+          <form-bean  name="staffbiodata"   type="com.hremsoft.formbean.hr.StaffBiodataForm"/>
+          <form-bean  name="taypayment"   type="com.hremsoft.formbean.hr.TaxPayment"/>
+                <form-bean  name="answerquestion3"    type="com.hremsoft.cgfns.controller.formbean.QuestionSubmit1"/> 
+
+          <form-bean  name="answerquestion"    type="com.hremsoft.cgfns.controller.formbean.QuestionSubmit"/> 
+          <form-bean  name="invitee"    type="com.hremsoft.cgfns.controller.formbean.ReferralSubmit"/> 
+                    <form-bean  name="retreivaluser"    type="com.hremsoft.cgfns.controller.formbean.QueryUserSubmit"/>    
+                    <form-bean  name="answerquestion2"    type="com.hremsoft.cgfns.controller.formbean.QuestionGeneralSubmitPin2"/>    
+
+<form-bean  name="answerquery"    type="com.hremsoft.cgfns.controller.formbean.QuestionSubmitPin"/>
+                    <form-bean  name="answerquestion1"    type="com.hremsoft.cgfns.controller.formbean.QuestionGeneralSubmitPin"/>    
+          <form-bean  name="uploadquestion"    type="com.hremsoft.cgfns.controller.formbean.QuestionForm"/>  
+          <form-bean  name="jobregupload"    type="com.hremsoft.negst.formbean.JobRegupload"/>
+           <form-bean  name="commentform"    type="com.comment.frameworkformbean.CommentForm1"/>
+          <form-bean  name="commentEditForm"    type="com.comment.frameworkformbean.CommentsEditForm"/>
+
+    </form-beans>
+    
+    <global-exceptions>
+    
+    </global-exceptions>
+
+    <global-forwards>
+        <forward name="welcome"  path="/Welcome.do"/>
+    </global-forwards>
+ 
+    <action-mappings>
+        <action path="/Welcome" forward="/welcomeStruts.jsp"/>
+        <action path="/about" forward="/about.jsp"/>
+        <action path="/features" forward="/features.jsp"/>
+        <action path="/pricing" forward="/pricing.jsp"/>
+        <action path="/training" forward="/training.jsp"/>
+        <action path="/contact" forward="/contact.jsp"/>
+        <action path="/privacy" forward="/privacy.jsp"/>
+        <action path="/terms" forward="/terms.jsp"/>
+        <action path="/support" forward="/contact.jsp"/>
+        
+         <action path="/chooseb" forward="/choosebundle.jsp"/>
+        <action path="/local" forward="/asbractsearch1.jsp"/>
+
+        <action path="/login" forward="/pinnumber.jsp"/> 
+        <action path="/lessonlist" forward="/homelesson.jsp"/>
+        <action path="/gview" forward="/FrameworkGeneralLogin.jsp"/>
+        <action path="/vslogin" forward="/vs/Login.jsp"/>
+        <action path="/vs" forward="/vs/FrameworkGeneralLogin.jsp"/>
+        <action path="/vsregister" forward="/vs/expressuserdetailsa.jsp"/>
+        <action path="/gviewsk" forward="/FrameworkGeneralskLogin.jsp"/>
+        <action path="/gviewc" forward="/FrameworkGeneralColLogin.jsp"/>
+        <action path="/gviewe" forward="/FrameworkGeneralLoginElearning.jsp"/>
+
+        <action path="/oesbest" forward="/oesbest10.jsp"/>
+        <action path="/oesutmeperformance" forward="/perfutmehome.jsp"/>
+        <action path="/oesolevelperformance" forward="/perfolevelhome.jsp"/>
+
+        <action path="/utme" forward="/FrameworkUtmeLogin.jsp"/>
+        <action path="/waec" forward="/FrameworkWaecLogin.jsp"/>
+        <action path="/jss" forward="/FrameworkJssLogin.jsp"/>
+        <action path="/ube" forward="/FrameworkUbeLogin.jsp"/>
+        <action path="/igcse" forward="/FrameworkIgcseLogin.jsp"/>
+        <action path="/buying" forward="/buying.jsp"/>
+        <action path="/onlinepurchase" forward="/onlinepurchase.jsp"/>
+
+       <action path="/addpicture" forward="/picture.jsp"/>
+        <action path="/addgroup" forward="/group.jsp"/>
+        <action path="/addevent" forward="/event.jsp"/>
+        <action path="/addproject" forward="/project.jsp"/>
+       <action path="/listall" forward="/allyear.jsp"/>
+      <action path="/adminuser" forward="/listalumniresult.jsp"/>
+         <action path="/year" forward="/year.jsp"/>
+        <action path="/listall" forward="/allyear.jsp"/>
+
+        <action path="/viewexpired" forward="/pinnumberexpired.jsp"/>
+        <action path="/view" forward="/FrameworkLogin.jsp"/>
+        <action path="/logout" forward="/homeout.jsp"/>
+        <action path="/expirelimits" forward="/pinlimitexpired.jsp"/> 
+        <action path="/home1" forward="/homejamb.jsp"/>
+        <action path="/choose" forward="/choosemodule.jsp"/>
+        <action path="/choose1" forward="/choosemodule11.jsp"/>
+        <action path="/choose2" forward="/choosemodule12.jsp"/>
+        <action path="/choosestyle" forward="/choosestyle12.jsp"/>
+        <action path="/choosestylec" forward="/choosestyle112.jsp"/>
+        <action path="/choosestylee" forward="/choosestyle12elearning.jsp"/>
+
+        <action path="/choosestyle111" forward="/choosestyle121.jsp"/>
+
+        <action path="/searchube" forward="/choosequestionube.jsp"/>
+        <action path="/searchupe" forward="/choosequestionupe.jsp"/>
+        <action path="/retreivepass" forward="/retreivepass.jsp"/>
+        <action path="/wronguser" forward="/invaliduser.jsp"/>
+        <action path="/querypass" forward="/querypassword.jsp"/>
+        <action path="/eventlist" forward="/eventlist.jsp"/>
+        <action path="/eventdetail" forward="/choosedet12.jsp"/>
+        <action path="/form" forward="/new/pages/forms/basic-form-elements.html"/>
+         
+        <action path="/pin" forward="/buyyourpin.jsp"/>
+        <action path="/edit" forward="/FrameworkLogin.jsp"/>
+        <action path="/user" forward="/userdetailsa.jsp"/>
+        <action path="/home" forward="/home.jsp"/>
+        <action path="/rhome" forward="/rhome.jsp"/>  
+        <action path="/noquestion" forward="/rhome.jsp"/>
+        <action path="/rmhome" forward="/rmhome.jsp"/>      
+           
+        <action path="/locals" forward="/new/showjson.jsp"/>      
+
+        <action path="/rutmehome" forward="/rutmehome.jsp"/>
+        <action path="/rolevelhome" forward="/rolevelhome.jsp"/>
+        <action path="/rjsshome" forward="/rjsshome.jsp"/>
+        <action path="/rubehome" forward="/rubehome.jsp"/>
+        <action path="/rigcsehome" forward="/rigcsehome.jsp"/>
+        <action path="/rsofthome" forward="/softwarehome.jsp"/>
+        <action path="/rschoolhome" forward="/schoolhome.jsp"/>
+        <action path="/lrubehome" forward="/lrubehome.jsp"/>
+        <action path="/lrubehomee" forward="/lrubehomeElearning.jsp"/>
+        <action path="/rubehomee" forward="/rubehomeElearning.jsp"/>
+        <action path="/mentalhome" forward="/mentalhome.jsp"/>
+        <action path="/rolevelhomee" forward="/rolevelhomeElearning.jsp"/>
+        <action path="/rjsshomeee" forward="/rjsshomeElearning.jsp"/>
+
+
+        <action path="/sathome" forward="/sathome.jsp"/>
+        <action path="/ietlshome" forward="/ietlshome.jsp"/>
+        <action path="/grehome" forward="/grehome.jsp"/>
+        <action path="/igcsehome" forward="/igcsehome.jsp"/>
+        <action path="/toeflhome" forward="/toeflhome.jsp"/>
+
+
+        <action path="/homeutme" forward="/homeutme.jsp"/>
+        <action path="/homeolevel" forward="/homeolevel.jsp"/>
+        <action path="/homeube" forward="/homeube.jsp"/>
+        <action path="/sample" forward="/homesample.jsp"/> 
+        <action path="/nhomejss" forward="/homejss1.jsp"/>
+        <action path="/nhomeigcse" forward="/homeigcse1.jsp"/>
+        <action path="/nhome" forward="/home1.jsp"/>
+        <action path="/nhomeutme" forward="/homeutme1.jsp"/>
+        <action path="/nhomeolevel" forward="/homeolevel1.jsp"/>
+        <action path="/nhomeube" forward="/homeube1.jsp"/>
+
+        <action path="/homejss" forward="/homejss.jsp"/>
+        <action path="/homeigcse" forward="/homeigcse.jsp"/>
+
+         <action path="/homelogin" forward="/homelogin.jsp"/>
+         <action path="/home2" forward="/home_2.jsp"/>
+         <action path="/home3" forward="/home_3.jsp"/>
+          <action path="/home4" forward="/home_4.jsp"/>
+         <action path="/home5" forward="/home_5.jsp"/>
+         <action path="/expire" forward="/pinnumberexpired.jsp"/>
+        <action path="/error" forward="/html/common/null.jsp"/>
+         <action path="/question2" forward="/whatkindofquestion2.jsp"/>
+        <action path="/register" forward="/expressuserdetailsa.jsp"/>
+        <action path="/erregister" forward="/erexpressuserdetailsa.jsp"/>
+        <action path="/ekitiigfregister" forward="/ekitiigfexpressuserdetailsa.jsp"/>
+        <action path="/kwanregister" forward="/kwanexpressuserdetailsa.jsp"/>
+
+
+        <action path="/skregister" forward="/expressuserdetailsask.jsp"/>
+
+        <action path="/userupdate1" forward="/updateexpressuserdetailsa.jsp"/>
+
+        <action path="/distributor" forward="/userdetailsd.jsp"/>
+    <action path="/bio" forward="/FingerprintSDKJavaAppletSample.jsp"/>
+    
+        <action path="/relogin" forward="/Login.jsp"/>
+        <action path="/reloginwaec" forward="/Loginwaec.jsp"/>
+        <action path="/reloginjss" forward="/Loginjss.jsp"/>              
+        <action path="/reloginigcse"  forward="/Loginigcse.jsp"/>
+        <action path="/updated" forward="/new/continuepage.jsp"/>           
+        <action path="/updatede" forward="/continuepageElearning.jsp"/>   
+    
+        <action path="/question" forward="/new/instruction.jsp"/> 
+        <action path="/myclassroomlesson" forward="/new/myclassrooms.jsp"/> 
+        <action path="/mytestroom" forward="/new/mytestroom.jsp"/> 
+        <action path="/myexamsroom" forward="/new/myexamsroom.jsp"/> 
+        <action path="/questione" forward="/instructionElearning.jsp"/> 
+            <action path="/myhomework" forward="/new/myhomework.jsp"/> 
+
+        <action path="/dquestion" forward="/dinstruction.jsp"/>        
+                   <action path="/question1111" forward="/question2.jsp"/>        
+                    <action path="/realonequest" forward="/question11.jsp"/>        
+
+                  <action path="/question112" forward="/question112.jsp"/>        
+                     <action path="/question12" forward="/question12.jsp"/>        
+           <action path="/dquestion1" forward="/dquestion1.jsp"/>        
+         <action path="/question1e" forward="/question1Elearning.jsp"/>        
+        <action path="/caquestion1" forward="/new/subjectquestion1.jsp"/>        
+        <action path="/mylaboratoryrooms" forward="/new/mylaboratoryrooms.jsp"/>        
+
+        <action path="/question1" forward="/new/question1.jsp"/>        
+         <action path="/questionlogin" forward="/question1login.jsp"/>   
+               <action path="/redirect1" forward="/thankyoupage1.jsp"/>
+              
+               <action path="/redirect" forward="/thankyoupage.jsp"/>
+       <action path="/existing" forward="/thankyoupageexistinguser.jsp"/> 
+       <action path="/emptypage" forward="/thankyoupageemptypage.jsp"/>
+
+
+
+
+<!-- This is 2024 Update  -->
+
+         <action  path="/addstafftolms" 
+          name="userFormNew1" 
+          validate="false"   
+          type="com.hremsoft.oes.api.ThirdPartyUserAPIAction"
+          scope= "session"
+          input="/new/index.jsp">
+            
+            
+            <forward name="api" path="/gview.do" redirect = "true"/>
+        </action>
+
+         <action  path="/addstudenttolms" 
+          name="userFormNew1"  
+          validate="false"  
+          type="com.hremsoft.oes.api.ThirdPartyUserAPIAction"
+          scope= "session"
+          input="/new/index.jsp">
+            
+            
+            <forward name="api" path="/gview.do" redirect = "true"/>
+        </action>
+
+<!-- This is end of 2024 Update  -->
+
+
+<!--   2023 update  -->
+
+         <action path="/createqr" forward="/new/createqr.jsp"/>
+         <action path="/manageviewer" forward="/new/viewerlist.jsp"/>
+         <action path="/manageevent" forward="/new/manageevent.jsp"/>
+         <action path="/editpay" forward="/new/editpay.jsp"/>
+
+
+<!--  New Link to new system update  -->
+  
+         <action path="/createcollege" forward="/new/college.jsp"/>
+        <action path="/createdepartment" forward="/new/department.jsp"/>
+        <action path="/createprogramme" forward="/new/programme.jsp"/>
+        <action path="/createfacultymember" forward="/new/facultymember.jsp"/>
+
+        <action path="/choosesystem" forward="/new/index.jsp"/>
+        <action path="/dashboard" forward="/new/index.jsp"/>
+        <action path="/newuserupdate" forward="/new/newuserupdate.jsp"/>
+        <action path="/newlowerube" forward="/new/page/lowerube.jsp"/>
+        <action path="/newmiddleube" forward="/new/page/middlepry.jsp"/>
+        <action path="/newheighube" forward="/new/page/higherjss.jsp"/>
+       <action path="/bestbrains" forward="/new/bestbrains.jsp"/>
+       <action path="/assignmentresult" forward="/new/assignmentresult.jsp"/>
+       <action path="/assignmentresult1" forward="/new/assignmentresult1.jsp"/>
+        
+     <action path="/collaborate" forward="/new/collaborate.jsp"/>
+
+       <action path="/newschoolwork" forward="/new/school.jsp"/>
+        <action path="/newcreateschool" forward="/new/school.jsp"/>
+         <action path="/newcreatelesson" forward="/new/page/lesson.jsp"/>
+        <action path="/newassignment" forward="/new/page/assignment.jsp"/>
+
+
+
+     <action path="/manageproduct" forward="/new/product.jsp"/>
+     <action path="/editproductinfo" forward="/new/editproduct.jsp"/>
+     <action path="/managepost" forward="/new/post.jsp"/>
+     <action path="/editpostinfo" forward="/new/editpost.jsp"/>
+
+     <action path="/managesitecontent" forward="/new/sitecontent.jsp"/>
+     <action path="/editsitecontentinfo" forward="/new/editsitecontent.jsp"/>
+
+
+
+     <action path="/continuous" forward="/new/continuous.jsp"/>
+         <action path="/examination" forward="/new/examination.jsp"/>
+        <action path="/classtype" forward="/new/classtype.jsp"/>
+        <action path="/viewreport" forward="/new/viewreportsheet.jsp"/>
+        <action path="/sca" forward="/new/sca.jsp"/>
+
+ 
+ <action path="/referuser" forward="/new/referuser.jsp"/>
+        <action path="/createrole" forward="/new/createrole.jsp"/>
+        <action path="/updateuserrole" forward="/new/updateuserrole.jsp"/>
+         <action path="/buypin" forward="/new/buypin.jsp"/>
+        <action path="/addcomment" forward="/new/comment.jsp"/>
+
+ <action path="/augment13" forward="/new/augment13.jsp"/>
+        <action path="/augment46" forward="/new/createrole.jsp"/>
+         <action path="/augment79" forward="/new/buypin.jsp"/>
+        <action path="/augmentsss" forward="/new/comment.jsp"/>
+        <action path="/attendance" forward="/new/attendancelist.jsp"/>
+
+<!--  This is for Invoicing  -->
+        <action path="/createlpo" forward="/new/lpo.jsp"/>
+        <action path="/createservice" forward="/new/service.jsp"/>
+        <action path="/createexpenditure" forward="/new/expenditure.jsp"/>
+        <action path="/createincome" forward="/new/income.jsp"/>
+        <action path="/createsales" forward="/new/sales.jsp"/>
+        <action path="/devuser" forward="/new/user1.jsp"/>
+
+        <action path="/createitem" forward="/new/item.jsp"/>
+        <action path="/createitemrequisition" forward="/new/requisition.jsp"/>
+
+       
+ <action path="/basic13" forward="/new/basic13.jsp"/>
+        <action path="/basic46" forward="/new/basic46.jsp"/>
+         <action path="/basic79" forward="/new/basic79.jsp"/>
+        <action path="/senior13" forward="/new/senior13.jsp"/>
+       
+ <action path="/pry13" forward="/new/pry13.jsp"/>   
+        <action path="/entrance46" forward="/new/entrance46.jsp"/>
+         <action path="/jss13" forward="/new/jss13.jsp"/>
+        <action path="/sss13" forward="/new/sss13.jsp"/>
+        <action path="/utme13" forward="/new/utme13.jsp"/>
+           <action path="/babcock" forward="/new/babcock.jsp"/>
+                <action path="/mentalwork" forward="/new/mentalwork.jsp"/>
+           <action path="/cibn" forward="/new/cibn.jsp"/>
+
+ <action path="/schoolwork" forward="/new/schoolwork1.jsp"/>
+        <action path="/createschool" forward="/new/school.jsp"/>
+        <action path="/editschool" forward="/new/editschool.jsp"/>
+        <action path="/manageeditschool" forward="/new/manageeditschool.jsp"/>
+        <action path="/managegradefacilities" forward="/new/managegradefacilities.jsp"/>
+      	   <action path="/managegradehealth" forward="/new/managegradehealth.jsp"/>
+      	   <action path="/managegradetransportation" forward="/new/managegradetransportation.jsp"/>
+      	   <action path="/managegradecommunication" forward="/new/managegradecommunication.jsp"/>
+
+        <action path="/ministryeditschool" forward="/new/ministryeditschool.jsp"/>
+        <action path="/createschoolout" forward="/registerschool.jsp"/>
+        <action path="/corporatepricing" forward="/pricing.jsp"/>
+        <action path="/uploadscore" forward="/new/uploadscore.jsp"/>
+        <action path="/uploadtestscore" forward="/new/uploadtestscore.jsp"/>
+        <action path="/uploadexamsscore" forward="/new/uploadexamsscore.jsp"/>
+        <action path="/createlectureai" forward="/new/createlectureai.jsp"/>
+
+         <action path="/createteacher" forward="/new/teachers.jsp"/>
+        <action path="/createsessionyear" forward="/new/sessionyear.jsp"/>
+        <action path="/createterm" forward="/new/term.jsp"/>
+        <action path="/createsubject" forward="/new/subject.jsp"/>
+        <action path="/subjectedit" forward="/new/subjectedit.jsp"/>
+        <action path="/health1" forward="/new/healthreport.jsp"/>
+
+        <action path="/classwork1" forward="/new/classwork1.jsp"/>
+        <action path="/classwork2" forward="/new/classwork2.jsp"/>
+        <action path="/classwork3" forward="/new/classwork3.jsp"/>
+        <action path="/classwork4" forward="/new/classwork4.jsp"/>
+
+        <action path="/account" forward="/new/account.jsp"/>
+        <action path="/outstanding" forward="/new/outstanding.jsp"/>
+        <action path="/bulkoutstanding" forward="/new/bulkoutstanding.jsp"/>
+
+        <action path="/outstandingreport" forward="/new/outstandingreport.jsp"/>
+
+        <action path="/createtransaction" forward="/new/bookkeeping.jsp"/>
+        <action path="/schooltrial" forward="/SchoolFrameworkLogin.jsp"/>
+        <action path="/studenttrial" forward="/StudentFrameworkLogin.jsp"/>
+        
+        <action path="/bookupload" forward="/new/bookupload.jsp"/>
+        <action path="/booklist" forward="/new/booklist.jsp"/>
+        <action path="/booksearch" forward="/new/booksearch.jsp"/>
+        <action path="/viewpersonalreportsheet" forward="/new/viewpersonalreportsheet.jsp"/>
+
+ <action path="/createassignment" forward="/new/createassignment.jsp"/>
+ <action path="/createtest" forward="/new/createtest.jsp"/>
+ <action path="/createexamination" forward="/new/createexamination.jsp"/>
+ <action path="/entranceexamination" forward="/new/entranceexamination.jsp"/>
+ <action path="/bbsexamination" forward="/new/bbsexamination.jsp"/>
+ <action path="/checkassignment" forward="/new/checkassignment.jsp"/>
+ <action path="/submitassignment" forward="/new/uploadassignment.jsp"/>
+ <action path="/manageassignment" forward="/new/manageassignment.jsp"/>
+ <action path="/manageoeqa" forward="/new/manageoeqa.jsp"/>
+
+
+
+ <action path="/createeditstudent" forward="/new/createeditstudent.jsp"/>
+
+ <action path="/subschoollist" forward="/new/schoolfaculty.jsp"/>
+ <action path="/assignment" forward="/new/assignment.jsp"/>
+        <action path="/test" forward="/new/test.jsp"/>
+         <action path="/exams" forward="/new/exams.jsp"/>
+         <action path="/successreg" forward="/new/oeqa.jsp"/>
+         <action path="/oeqafederal" forward="/new/oeqafederal.jsp"/>
+         <action path="/oeqaabuja" forward="/new/oeqaabuja.jsp"/>
+          <action path="/oeqabauchi" forward="/new/oeqabauchi.jsp"/>
+   
+        <action path="/reviewassignment" forward="/new/reviewassignment.jsp"/>
+        <action path="/showallassignment" forward="/new/showallassignment.jsp"/>
+
+        <action path="/reviewtest" forward="/new/reviewtest.jsp"/>
+        <action path="/opportunity" forward="/opportunity.jsp"/>
+        <action path="/reviewexams" forward="/new/reviewexams.jsp"/>
+        <action path="/reviewquestion" forward="/new/reviewquestion.jsp"/>
+        <action path="/reviewquestion1" forward="/new/reviewquestion1.jsp"/>
+        <action path="/scfall" forward="/new/scfall.jsp"/>
+
+   <!-- action path="/addpin" forward="/new/pin.jsp"/ -->
+          <action path="/addquestion" forward="/new/questions.jsp"/>
+      <action path="/addcomment" forward="/new/comment.jsp"/>
+      <action path="/addpin" forward="/new/uploadpins.jsp"/>
+      <action path="/assignpin" forward="/new/assignpin.jsp"/>
+      <action path="/registerpin" forward="/new/registerpin.jsp"/>      
+      <action path="/registerlesson" forward="/new/registerlesson.jsp"/>
+      <action path="/setquestions" forward="/new/updatequestions.jsp"/>
+
+      <action path="/newuserupdate" forward="/new/newuserupdate.jsp"/>
+      
+         <action path="/viewpin" forward="/pin.jsp"/>
+        <action path="/stat" forward="/statistic.jsp"/>
+        <action path="/report" forward="/report.jsp"/>
+        <action path="/reportgraph" forward="/graph.jsp"/>
+       <action path="/help" forward="/pin.jsp"/>
+        <action path="/pinmap" forward="/pinmapping.jsp"/>
+        <action path="/pintel" forward="/pintelecoms.jsp"/>
+        <action path="/ulogin" forward="/FrameworkUniversityLogin.jsp"/>          
+        <action path="/bat" forward="/bat.jsp"/>          
+        <action path="/ekiticontent" forward="/ContentLogin.jsp"/>          
+        <action path="/oyoschools" forward="/oyologin.jsp"/>          
+        <action path="/kwan" forward="/kwan.jsp"/>          
+        <action path="/uloginagain" forward="/FrameworkUniversityLogin.jsp"/>          
+
+        <action path="/edit" forward="/pinedit.jsp"/> 
+        <action path="/notregister" forward="/FrameworkGeneralLogin.jsp"/>          
+       <action path="/update" forward="/listresult.jsp"/> 
+       <action path="/localmove" forward="/asbractsearch1.jsp"/>
+       <action path="/localmove1" forward="/asbractsearch2.jsp"/>
+
+       <action path="/redirect1" forward="/thankyoupage.jsp"/>
+       <action path="/choose" forward="/new/index.jsp"/>
+              <action path="/updaterole" forward="/new/updateuserrole.jsp"/>
+
+              <action path="/createrole" forward="/new/createrole.jsp"/>
+              <action path="/newuserupdate" forward="/new/newuserupdate.jsp"/>
+              <action path="/newuserupdates" forward="/new/newuserupdates.jsp"/>
+              <action path="/newuserupdatea" forward="/new/newuserupdatea.jsp"/>
+
+              <action path="/aboutassessment" forward="/new/aboutassessment.jsp"/>
+              <action path="/dashboard" forward="/new/index.jsp"/>
+         <action path="/selectmodule" forward="/new/managemodule.jsp"/>
+
+              <action path="/redirect2" forward="/thankyoupage.jsp"/>
+	   <action path="/school0" forward="/new/selectschool.jsp"/>
+ 	   <action path="/createstudent" forward="/new/student.jsp"/>
+ 	   <action path="/listallstudent" forward="/new/allstudent.jsp"/>
+ 	   <action path="/createlesson" forward="/new/subjectlesson.jsp"/>
+ 	   <action path="/viewquestion" forward="/new/viewquestion.jsp"/>
+           <action path="/createquestion" forward="/new/createquestion.jsp"/>
+           <action path="/trial" forward="/new/createtrial.jsp"/>
+
+      	   <action path="/createstudents" forward="/new/student.jsp"/>
+  	   <action path="/createteachers" forward="/new/teachers.jsp"/>
+  	   <action path="/createlessons" forward="/new/subject.jsp"/>
+  	   <action path="/createterm" forward="/new/term.jsp"/>
+  	   <action path="/createsession" forward="/new/session.jsp"/>
+      	   <action path="/uploadquestion" forward="/new/uploadquestion.jsp"/>
+      	   <action path="/uploadreport" forward="/new/reportsheet.jsp"/>
+      	   <action path="/graphicreport" forward="/new/reportsheet.jsp"/>
+      	   <action path="/report" forward="/new/uploadreport.jsp"/>
+      	   <action path="/enterchallenge" forward="/new/enterchallenge.jsp"/>
+
+      	   <action path="/referral" forward="/new/referral.jsp"/>
+      	   <action path="/checklist" forward="/new/checklist.jsp"/>
+      	   <action path="/editschool" forward="/new/editschool.jsp"/>
+      	   <action path="/editministryschool" forward="/new/editministryschool.jsp"/>
+      	   <action path="/gradefacilities" forward="/new/gradefacilities.jsp"/>
+      	   <action path="/gradeeditfacilities" forward="/new/gradeeditfacilities.jsp"/>
+      	   <action path="/gradehealth" forward="/new/gradehealth.jsp"/>
+      	   <action path="/gradeedithealth" forward="/new/gradeedithealth.jsp"/>
+      	   <action path="/gradetransportation" forward="/new/gradetransportation.jsp"/>
+      	   <action path="/gradeedittransportation" forward="/new/gradeedittransportation.jsp"/>
+      	   <action path="/gradevirtuallearning" forward="/new/gradevirtuallearning.jsp"/>
+      	   <action path="/gradeeditvirtuallearning" forward="/new/gradeeditvirtuallearning.jsp"/>
+      	   <action path="/gradecommunication" forward="/new/gradecommunication.jsp"/>
+      	   <action path="/gradeeditcommunication" forward="/new/gradeeditcommunication.jsp"/>
+
+      	   <action path="/pinpurchase" forward="/pinpurchase.jsp"/>
+      	   <action path="/purchasepin" forward="/pinpurchase.jsp"/>
+      	   <action path="/sat" forward="/new/sat.jsp"/>
+      	   <action path="/pinpurchaseform" forward="/pinpurchaseform.jsp"/>
+      	   <action path="/pingenerated" forward="/pingenerated.jsp"/>
+
+      	   <action path="/addlesson" forward="/new/lesson.jsp"/>
+      	   <action path="/getbasicer" forward="/new/basicer.jsp"/>
+      	   <action path="/getsecondaryer" forward="/new/secondaryer.jsp"/>
+      	   <action path="/getuniversityer" forward="/new/universityer.jsp"/>
+      	   <action path="/gettraininger" forward="/new/traininger.jsp"/>
+              <action path="/cainstruction1" forward="/new/subjectinstruction.jsp"/>
+              <action path="/subjectquestion1" forward="/new/subjectquestion1.jsp"/>
+              <action path="/subjectupdated" forward="/new/subjectcontinuepage.jsp"/>
+              <action path="/createstock" forward="/new/item.jsp"/>
+              <action path="/createcategory" forward="/new/category.jsp"/>
+              <action path="/createrequisition" forward="/new/requisition.jsp"/>
+              <action path="/createinvoice" forward="/new/invoice.jsp"/>
+              <action path="/collaboratetopic" forward="/new/collaboratetopic.jsp"/>
+              <action path="/showledger" forward="/new/ledger.jsp"/>
+              <action path="/createsubjecth" forward="/new/subjecthead.jsp"/>
+              <action path="/subjectheadedit" forward="/new/subjectheadedit.jsp"/>
+              
+              <action path="/createsubjecthbulk" forward="/new/bulksubjecthead.jsp"/>
+              <action path="/scheme" forward="/new/scheme.jsp"/>
+              <action path="/calender" forward="/new/calender.jsp"/>
+              <action path="/calenderview" forward="/new/calenderview.jsp"/>
+              <action path="/calendarview" forward="/new/calenderview.jsp"/>
+
+              <action path="/schemeview" forward="/new/schemeview.jsp"/>
+              <action path="/schemeviewl" forward="/new/schemeviewl.jsp"/>
+
+
+              <action path="/createreportlecture" forward="/new/createreportlecture.jsp"/>
+              <action path="/transportation" forward="/new/transportation.jsp"/>
+              <action path="/excursion" forward="/new/excursion.jsp"/>
+              <action path="/health" forward="/new/health.jsp"/>
+              <action path="/healthreport" forward="/new/healthreport.jsp"/>
+              <action path="/communication1" forward="/new/communication1.jsp"/>
+              <action path="/communication2" forward="/new/communication2.jsp"/>
+              <action path="/communication" forward="/new/communication2.jsp"/>
+              <action path="/communicationlist" forward="/new/communicationlist.jsp"/>
+              <action path="/communicationupdate2" forward="/new/communicationupdate2.jsp"/>
+              <action path="/leave" forward="/new/studentrequest.jsp"/>
+              <action path="/leavelist" forward="/new/requestlist.jsp"/>
+
+              <action path="/lecture" forward="/new/lecture.jsp"/>
+              <action path="/lectureedit" forward="/new/lectureedit.jsp"/>
+              <action path="/programmeedit" forward="/new/programmeedit.jsp"/>
+              <action path="/schooledit" forward="/new/schooledit.jsp"/>
+              <action path="/collegeedit" forward="/new/collegeedit.jsp"/>
+              <action path="/departmentedit" forward="/new/departmentedit.jsp"/>
+              <action path="/showeditlecture" forward="/new/editlectureinterface.jsp"/>
+              <action path="/lecture1" forward="/new/lecture1.jsp"/>
+              <action path="/showlecture" forward="/new/showlecture.jsp"/>
+              <action path="/showlecturedetail" forward="/new/showlecturedetail.jsp"/>
+              <action path="/im" forward="/new/issue.jsp"/>
+              <action path="/cm" forward="/new/call.jsp"/>
+              <action path="/classarm" forward="/new/classarm.jsp"/> 
+              <action path="/showstudent" forward="/new/showstudent.jsp"/>
+              <action path="/showstudent1" forward="/new/showstudent1.jsp"/>
+              <action path="/showstudentreport" forward="/new/showstudentreport.jsp"/>
+              <action path="/viewreport1" forward="/new/showreportsheet.jsp"/>
+              <action path="/createremarks" forward="/new/createremarks.jsp"/>
+              <action path="/createtraits" forward="/new/createtraits.jsp"/>
+              <action path="/createblog" forward="/new/createblog.jsp"/>
+
+              <action path="/traitsreport" forward="/new/traitsreport.jsp"/>
+              <action path="/blogreport" forward="/new/blogreport.jsp"/>
+              <action path="/studentstatus1" forward="/new/changestatus.jsp"/>
+              <action path="/studentstatus" forward="/new/changestatus.jsp"/>
+              <action path="/successful" forward="/new/successful.jsp"/>
+
+             <action path="/loan" forward="/new/loan.jsp"/>
+
+             <action path="/leave" forward="/new/leave.jsp"/>
+              <action path="/pickup" forward="/new/pickup.jsp"/>
+              <action path="/payroll" forward="/new/payroll.jsp"/>
+              <action path="/helpdesk" forward="/new/helpdesk.jsp"/>
+              <action path="/accommodation" forward="/new/accommodation.jsp"/>
+              <action path="/security" forward="/new/security.jsp"/>
+
+              <action path="/spopulation" forward="/new/spopulation.jsp"/>
+              <action path="/stpopulation" forward="/new/stpopulation.jsp"/>
+              <action path="/stupopulation1" forward="/new/stupopulation.jsp"/>
+              <action path="/stuschpopulation" forward="/new/stuschpopulation.jsp"/>
+              <action path="/stbpopulation" forward="/new/stbpopulation.jsp"/>
+              <action path="/stspopulation" forward="/new/stspopulation.jsp"/>
+
+
+<!--  This is for Invoicing  -->
+        <action path="/ejournal" forward="/new/ejournal.jsp"/>
+
+<!-- This is 2023 Update  -->
+          <action  path="/addmoduleaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddProjectModuleAction"
+          scope= "session"
+          input="/dashboard.jsp">
+                   
+          <forward name="success" path="/selectmodule.do" redirect = "true"/>
+        </action>
+
+        <action  path="/enrolnow" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.web.KeepCourseContentLogin"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+
+         <action  path="/reportlecture" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.LectureTitleAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+         <action  path="/reportsubject" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.CourseTitleAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+
+                 <action  path="/reportsubebAPIteachers" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.TeacherAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+                 <action  path="/reportarmAPI" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ArmAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+       <action  path="/reportAllStudents" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.UserSubebAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+
+
+               <action  path="/reportAllTeachers" 
+          name="userForm1"  
+          validate="false"  
+          type="com.hremsoft.oes.api.TeacherSubebAPIAction1"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+
+         <action  path="/reportTopic" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.TopicTitleAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+
+        <action  path="/addattendanceactionapi" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddAttendanceAPIAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+                <action  path="/reportlect"  
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.TopicAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+         <action  path="/ussdqp" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ERBBestBrainsAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="api" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+                 <action  path="/addeventsaction" 
+          name="pinform" 
+          validate="false"  
+          type="com.hremsoft.school.features.AddProgrammeEventAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="success" path="/gview.do" redirect = "true"/>
+        </action>
+
+
+         <action  path="/getallschoolpost" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.PostAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+        <action  path="/getallschoolsitecontent" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.SiteContentAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+        <action  path="/getallschoolproduct" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ProductAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+
+        <action  path="/getteacherdetail" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.UserTeacherAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+        <action  path="/getallersschoollecture" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ERSLectureAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+                <action  path="/getalleruschoollecture" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ERULectureAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+        <action  path="/getallertschoollecture" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ERTLectureAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+        <action  path="/getallerbschoollecture" 
+          name="userForm1" 
+          validate="false"  
+          type="com.hremsoft.oes.api.ERBLectureAPIAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="login" path="/Welcome.do" redirect = "true"/>
+        </action>
+
+        <action  path="/createqraction" 
+          name="lessonformlect" 
+          validate="false"  
+          type="com.hremsoft.oes.web.AddQRCodeAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="registered" path="/createqr.do" redirect = "true"/>
+        </action>
+ 
+<!--  End of 2023-->
+<!-- 2022 updates below-->
+
+        <action  path="/addproduct" 
+          name="lessonform" 
+          validate="false"  
+          type="com.hremsoft.oes.web.AddProductAction"
+          scope= "session"
+          input="/new/product.jsp">
+            
+            
+            <forward name="registered" path="/manageproduct.do" redirect = "true"/>
+        </action>
+
+        <action  path="/addpost" 
+          name="lessonform" 
+          validate="false"  
+          type="com.hremsoft.oes.web.AddPostAction"
+          scope= "session"
+          input="/new/post.jsp">
+            
+            
+            <forward name="registered" path="/managepost.do" redirect = "true"/>
+        </action>
+
+                <action  path="/addsitecontent" 
+          name="lessonform" 
+          validate="false"  
+          type="com.hremsoft.oes.web.AddSiteContentAction"
+          scope= "session"
+          input="/new/sitecontent.jsp">
+            
+            
+            <forward name="registered" path="/managesitecontent.do" redirect = "true"/>
+        </action>
+
+        <action  path="/showproductaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.oes.web.AddShowProductAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editproduct.do" redirect = "true"/>
+        </action>
+
+                <action  path="/showpostaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.oes.web.AddShowPostAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editpost.do" redirect = "true"/>
+        </action>
+
+       <action  path="/showsitecontentaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.oes.web.AddShowSiteContentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editsitecontent.do" redirect = "true"/>
+        </action>
+
+        <action  path="/deletepost" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.DeletePostAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/managepost" redirect = "true"/>
+        
+       </action>
+
+
+               <action  path="/deleteproduct" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.DeleteProductAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/manageproduct" redirect = "true"/>
+        
+       </action>
+
+               <action  path="/deletesitecontent" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.DeletePostAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/managesitecontent" redirect = "true"/>
+        
+       </action>
+
+
+        <action  path="/addcollegeaction" 
+          name="userFormNew1" 
+          validate="false"  
+          type="com.hremsoft.school.AddCollegeAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createcollege.do" redirect = "true"/>
+        </action>
+
+
+        <action  path="/adddepartmentaction" 
+          name="userFormNew1" 
+          validate="false"  
+          type="com.hremsoft.school.AddDepartmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createdepartment.do" redirect = "true"/>
+        </action>
+
+
+        <action  path="/addprogrammeaction" 
+          name="userFormNew1" 
+          validate="false"  
+          type="com.hremsoft.school.AddProgrammeAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createprogramme.do" redirect = "true"/>
+        </action>
+
+
+<!-- end of 2022 update-->
+
+
+
+        <action  path="/addcommentaction" 
+          name="answerquery" 
+          validate="false"  
+           
+          type="com.hremsoft.cgfns.nurse.controller.AddCommentOESAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+             
+            <forward name="success" path="/addcomment.do" redirect = "true"/>
+        </action>
+
+ <action  path="/stupopulation" 
+          name="pinform" 
+          validate="false"  
+           
+          type="com.hremsoft.school.features.QueryLocalGovtInSchoolAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+             
+            <forward name="success" path="/stupopulation1.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/stuschoolpopulation" 
+          name="pinform" 
+          validate="false"  
+           
+          type="com.hremsoft.school.features.QueryDetailSchoolReportAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+             
+            <forward name="success" path="/stuschpopulation.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/seeallsubmission" 
+          name="pinform" 
+          validate="false"  
+           
+          type="com.hremsoft.school.features.ShowSubmissionAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+             
+            <forward name="success" path="/showallassignment.do" redirect = "true"/>
+        </action> 
+
+
+
+<action  path="/statusupdate" 
+          name="pinform" 
+          validate="false"  
+           
+          type="com.hremsoft.cgfns.nurse.controller.AddUserStatusAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+             
+            <forward name="success" path="/studentstatus1.do" redirect = "true"/>
+        </action>
+
+
+        
+<action  path="/searchschool1" 
+          name="schooldetail" 
+          validate="false"   
+          
+          type="com.hremsoft.assessment.SearchSchoolAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/school0.do" redirect = "true"/>
+        </action>
+		
+		       <action  path="/searchschool2" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.assessment.SearchSchoolListAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/school2.do" redirect = "true"/>
+        </action>
+
+ 
+        <action  path="/addenrolmentaction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.assessment.AddEnrolmentAssessmentAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/school3.do" redirect = "true"/>
+        </action>
+        
+        <action  path="/addteacheraction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.assessment.AddTeachersAssessmentAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/learners1.do" redirect = "true"/>
+        </action>
+		
+		 <action  path="/showlocal" 
+        name="userFormNew1" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowLocalAction"
+        scope= "session"
+        input="/selectschool.jsp">
+            
+
+           <forward name="update" path="/localmove.do" redirect = "true"/>
+           
+           
+       </action>
+       
+       	 <action  path="/showlocal2" 
+        name="schooldetail" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowLocalAction1"
+        scope= "session"
+        input="/selectschool.jsp">
+            
+
+           <forward name="update" path="/localmove1.do" redirect = "true"/>
+       </action>
+
+
+<action  path="/addroleaction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddRoleOESAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createrole.do" redirect = "true"/>
+        </action>
+
+ 
+
+ <action  path="/addschoolcomment"  
+        name="lessonform" 
+        validate="true"  
+
+        type="com.hremsoft.comments.controller.AddSchoolOESAction5"
+        scope= "session">
+            
+
+           <forward name="registered" path="choose.do" redirect = "true"/>
+           <forward name="notregistered" path="notregister.do" redirect = "true"/>
+           <forward name="alreadyregistered" path="already.do" redirect = "true"/>
+           <forward name="contentisnull" path="notregister.do" redirect = "true"/>
+
+       </action>
+
+<action  path="/lessondetail1" 
+        name="lessonform" 
+        validate="false"  
+        type="com.hremsoft.lesson.controller.LessonAdminAction"
+        scope= "session"
+        input="/html/portlet/lesson/lesson.jsp">
+            
+
+          <forward name="registered" path="dashboard.do" redirect = "true"/>
+           <forward name="notregistered" path="notregister.do" redirect = "true"/>
+           <forward name="alreadyregistered" path="already.do" redirect = "true"/>
+           <forward name="contentisnull" path="notregister..do" redirect = "true"/>
+       </action> 
+
+
+ <action  path="/addteacherscomment" 
+        name="lessonform" 
+        validate="true"  
+
+        type="com.hremsoft.comments.controller.AddTeacherOESAction5"
+        scope= "session">
+            
+
+           <forward name="registered" path="choose.do" redirect = "true"/>
+           <forward name="notregistered" path="gview.do" redirect = "true"/>
+           <forward name="alreadyregistered" path="already.do" redirect = "true"/>
+           <forward name="contentisnull" path="notregister.do" redirect = "true"/>
+
+       </action>
+       
+      <action  path="/aboutquerynow12" 
+        name="answerquestion" 
+        validate="true"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowListQuestionAction1"
+        scope= "session">
+            
+
+           <forward name="updatelist" path="/question1.do" redirect = "true"/>
+
+       </action>
+
+
+ <action  path="/seequestion" 
+        name="qform" 
+        validate="true"  
+
+        type="com.hremsoft.question.controller.StoreQuestionAction"
+        scope= "session">
+            
+
+           <forward name="success" path="/reviewquestion1.do" redirect = "true"/>
+
+       </action>
+
+
+
+
+
+
+
+<action  path="/addupdatestatus" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddUpdateUserAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/account.do" redirect = "true"/>
+        </action>
+
+<action  path="/addupdateuseraction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddUpdateUserOESAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/newuserupdate.do" redirect = "true"/>
+        </action>
+  
+<action  path="/addreferuseraction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddReferOESAction"
+          scope= "session"
+          input="/new/dashboard.jsp">
+            
+            
+            <forward name="success" path="/referuser.do" redirect = "true"/>
+        </action>
+
+
+    
+                <action  path="/addschool" 
+        name="schooldetail" 
+        validate="false"  
+        type="com.hremsoft.assessment.AddSchoolAssessmentAction"
+        scope= "session"
+        input="/new/registerschool.jsp">
+        <forward name="success" path="/school0.do" redirect = "true"/>
+        
+       </action>    
+        
+       
+            <action  path="/addlearners1" 
+        name="answerquery" 
+        validate="false"  
+        type="com.hremsoft.assessment.AddGradingAssessmentAction"
+        scope= "session"
+        input="/new/registerschool.jsp">
+        <forward name="success" path="/learner2.do" redirect = "true"/>
+        
+       </action>
+       
+         <action  path="/addlearners2" 
+        name="answerquery" 
+        validate="false"  
+        type="com.hremsoft.assessment.AddGradingAssessmentAction"
+        scope= "session"
+        input="/new/registerschool.jsp">
+        <forward name="success" path="/learners3.do" redirect = "true"/>
+        
+       </action>
+       
+         <action  path="/addlearners3" 
+        name="answerquery" 
+        validate="false"  
+        type="com.hremsoft.assessment.AddGradingAssessmentAction"
+        scope= "session"
+        input="/new/registerschool.jsp">
+        <forward name="success" path="/learners4.do" redirect = "true"/>
+        
+       </action>
+       
+        <action  path="/out" 
+        name="answerquestion1" 
+        validate="false"  
+        type="com.hremsoft.cgfns.nurse.controller.LogoutNAction"
+        scope= "session"
+        input="/html/portlet/home.jsp">
+        <forward name="success" path="/gview.do" redirect = "true"/>
+        
+       </action>
+       
+        <action
+               path="/frameworklogin11a" type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkChurchGNLoginAction2"
+               name="frameworkLoginGForm" scope="session"
+               input="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+               unknown="false" validate="false">
+             
+
+               <forward    name="NotLoggedIn"    path="/user.do" redirect = "true"/>
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+ 
+               <forward    name="wrongbundle"   path="/choosesystem.do" redirect = "true"/>
+               <forward    name="notregister"   path="/relogin.do" redirect = "true"/>
+
+               <forward    name="Login"   path="/relogin.do" redirect = "true"/>
+               <forward    name="pinagain"   path="/redirect1.do" redirect = "true"/>      
+
+               <forward    name="pinagain1"   path="/redirect1.do" redirect = "true"/>              
+
+
+              </action>
+
+
+        <action
+               path="/frameworkmobilelogin" type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkMobileLogin2"
+               name="frameworkLoginGForm" scope="session"
+               input="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+               unknown="false" validate="false">
+             
+
+               <forward    name="NotLoggedIn"    path="/user.do" redirect = "true"/>
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+ 
+               <forward    name="wrongbundle"   path="/choosesystem.do" redirect = "true"/>
+               <forward    name="notregister"   path="/relogin.do" redirect = "true"/>
+
+               <forward    name="Login"   path="/relogin.do" redirect = "true"/>
+               <forward    name="pinagain"   path="/redirect1.do" redirect = "true"/>      
+
+               <forward    name="pinagain1"   path="/redirect1.do" redirect = "true"/>              
+
+
+              </action>
+
+
+
+        <action
+               path="/frameworkReactmobilelogin" type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkReactMobileLogin2"
+               name="frameworkLoginGForm" scope="session"
+               input="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+               unknown="false" validate="false">
+             
+
+               <forward    name="NotLoggedIn"    path="/user.do" redirect = "true"/>
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+ 
+               <forward    name="wrongbundle"   path="/choosesystem.do" redirect = "true"/>
+               <forward    name="notregister"   path="/relogin.do" redirect = "true"/>
+
+               <forward    name="Login"   path="/relogin.do" redirect = "true"/>
+               <forward    name="pinagain"   path="/redirect1.do" redirect = "true"/>      
+
+               <forward    name="pinagain1"   path="/redirect1.do" redirect = "true"/>              
+
+
+              </action>
+     
+    <action
+               path="/frameworklogin11ua" type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkChurchGNLoginAction2"
+               name="frameworkLoginGForm" scope="session"
+               input="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+               unknown="false" validate="false">
+             
+
+               <forward    name="NotLoggedIn"    path="/user.do" redirect = "true"/>
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+ 
+               <forward    name="wrongbundle"   path="/choosesystem.do" redirect = "true"/>
+               <forward    name="notregister"   path="/uloginagain.do" redirect = "true"/>
+
+               <forward    name="Login"   path="/relogin.do" redirect = "true"/>
+               <forward    name="pinagain"   path="/redirect1.do" redirect = "true"/>      
+
+               <forward    name="pinagain1"   path="/redirect1.do" redirect = "true"/>              
+
+
+              </action>
+  
+
+
+
+       <action  path="/pinnumbera2" 
+        name="answerquestion1" 
+        validate="false"  
+        type="com.hremsoft.cgfns.nurse.controller.QueryGeneralPinAction1"
+        scope= "session"
+        input="/pinnumber.jsp">
+        <forward name="success" path="/gview.do" redirect = "true"/>
+        <forward name="retry" path="/redirect.do" redirect = "true"/>
+        <forward name="retrywithreasons" path="/view.do" redirect = "true"/>
+        <forward name="retrylimits" path="/expirelimits.do" redirect = "true"/>
+        <forward name="personal" path="/homejamb.do" redirect = "true"/>
+
+        <forward name="successexpired"  path="/viewexpired.do" redirect = "true"/>
+       </action>
+       
+    
+                
+      <action  path="/pindetail" 
+        name="pinform" 
+        validate="true"  
+        parameter="operation"
+        type="com.hremsoft.pin.controller.AddFrameworkPinAction"
+        scope= "session"
+        input="/pin.jsp">
+            
+
+           <forward name="success" path="/addpin.do" redirect = "true"/>
+           <forward name="notregistered" path="/notregister.do" redirect = "true"/>
+           <forward name="alreadyregistered" path="/already.do" redirect = "true"/>
+           <forward name="contentisnull" path="/notregister.do" redirect = "true"/> 
+       </action> 
+
+ <action  path="/pinm" 
+        name="pinform" 
+        validate="true"  
+        parameter="operation"
+        type="com.hremsoft.mapping.AddFrameworkPinMappingAction"
+        scope= "session"
+        input="/pin.jsp">
+            
+
+           <forward name="success" path="/.do" redirect = "true"/>
+           <forward name="notregistered" path="/notregister" redirect = "true"/>
+           <forward name="alreadyregistered" path="/already" redirect = "true"/>
+           <forward name="contentisnull" path="/notregister.jsp" redirect = "true"/> 
+       </action>      
+                                   
+                 
+ <action  path="/pint" 
+        name="pinform" 
+        validate="true"  
+        parameter="operation"
+        type="com.hremsoft.telecoms.AddFrameworkPinTelecomsAction"
+        scope= "session"
+        input="/pin.jsp">
+            
+
+           <forward name="success" path="/dashboard.do" redirect = "true"/>
+           <forward name="notregistered" path="/notregister.do" redirect = "true"/>
+       </action>
+
+ <action  path="/userpindetail" 
+        name="pinform" 
+        validate="true"  
+        parameter="operation"
+        type="com.hremsoft.pin.controller.AddFrameworkPinUserAction"
+        scope= "session"
+        input="/pin.jsp">
+            
+
+           <forward name="success" path="/dashboard.do" redirect = "true"/>
+           <forward name="notregistered" path="/gview.do" redirect = "true"/>
+       </action> 
+       
+      
+
+<action  path="/addcommentaction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddCommentOESAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/addcomment.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addroleaction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddRoleOESAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createrole.do" redirect = "true"/>
+        </action>
+<action  path="/addteacheraction1" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddTeacherAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createteacher.do" redirect = "true"/>
+        </action>
+
+<action  path="/addstudentaction" 
+          name="userFormNew1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddStudentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addqaschoolaction" 
+          name="userFormNew1" 
+          validate="false"  
+          
+          type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkInternalUserChurchExpressGeneralNCommonAction1"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/successful.do" redirect = "true"/>
+        </action>
+
+<action  path="/addschoolaction" 
+          name="userFormNew1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/showschoolaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editschool.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowschoolaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/manageeditschool.do" redirect = "true"/>
+        </action>
+
+       <action  path="/manageschoolaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.ManageSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/manageoeqa.do" redirect = "true"/>
+        </action>
+
+<action  path="/showfacultyaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowFacilityAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+            
+            
+            <forward name="update" path="/gradefacilities.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowfacultyaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowFacilityAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+            
+            
+            <forward name="update" path="/managegradefacilities.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/showtransportationaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowSchoolTransportationAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+            
+            
+            <forward name="update" path="/gradetransportation.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowtransportationaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowSchoolTransportationAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+            
+            
+            <forward name="update" path="/managegradetransportation.do" redirect = "true"/>
+        </action>
+
+<action  path="/showvirtuallearningaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowVirtualLearningAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+                        
+            <forward name="update" path="/gradevirtuallearning.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowvirtuallearningaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowVirtualLearningAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+                        
+            <forward name="update" path="/managegradevirtuallearning.do" redirect = "true"/>
+        </action>
+
+<action  path="/showcommunicationaction" 
+          name="userForm1"  
+          validate="false"  
+            
+          type="com.hremsoft.school.AddShowCommunicationAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+            
+            
+            <forward name="update" path="/gradecommunication.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowcommunicationaction" 
+          name="userForm1"  
+          validate="false"  
+            
+          type="com.hremsoft.school.AddShowCommunicationAction"
+          scope= "session"   
+          input="/dashboard.jsp"> 
+            
+            
+            <forward name="update" path="/managegradecommunication.do" redirect = "true"/>
+        </action>
+
+<action  path="/showhealthaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.ShowSchoolHealthFacilities"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/gradehealth.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowhealthaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.ShowSchoolHealthFacilities"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/managegradehealth.do" redirect = "true"/>
+        </action>
+
+<action  path="/showclassroomaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowClassroomAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editclassroom.do" redirect = "true"/>
+        </action>
+
+<action  path="/manageshowclassroomaction" 
+          name="userForm1" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddShowClassroomAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/manageeditclassroom.do" redirect = "true"/>
+        </action>
+
+       <action  path="/updateschoolaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.EditSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/editschool.do" redirect = "true"/>
+        </action>
+       <action  path="/updatefacilitiesaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.EditFacilitiesAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/gradefacilities.do" redirect = "true"/>
+        </action>
+
+   <action  path="/updatehealthfacilitiesaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.EditHealthAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/gradehealth.do" redirect = "true"/>
+        </action>
+
+
+  <action  path="/updatetransportationaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.EditSchoolTransportationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/gradetransportation.do" redirect = "true"/>
+        </action>
+
+  <action  path="/updatecommunicationaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.EditCommunicationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/gradecommunication.do" redirect = "true"/>
+        </action>
+
+ <action  path="/updatevirtuallearningaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.EditVirtualLearningAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/gradevirtuallearning.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/ministryupdateschoolaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddMinistryEditSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/ministryeditschool.do" redirect = "true"/>
+        </action>
+
+<action  path="/addoutstandingaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOwningFeeAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/outstanding.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addaccommodation" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddAccommodationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/accommodation.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addreception" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddReceptionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/helpdesk.do" redirect = "true"/>
+        </action>
+
+<action  path="/addsecurity" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddSecurityGatePassAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/security.do" redirect = "true"/>
+        </action>
+
+<action  path="/addpickup" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddPickUpAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            <forward name="registered" path="/pickup.do" redirect = "true"/>
+        </action>
+
+<action  path="/addleave" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddStaffLeaveAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/leave.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addbulkoutstandingaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddBulkOwningFeeAction"
+          scope= "session"
+          input="/dashboard.jsp">     
+            <forward name="success" path="/bulkoutstanding.do" redirect = "true"/>
+        </action>
+
+<action  path="/addbulkpayrollaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddBulkPayrollAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/payroll.do" redirect = "true"/>
+        </action>
+
+
+
+        <action  path="/addreferralaction" 
+          name="answerquestion" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddContactAction"
+          scope= "session"
+          input="/referral.jsp">
+            
+            
+            <forward name="success" path="/referral.do" redirect = "true"/>
+        </action>
+
+<action  path="/addexaminationaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddExaminationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addpractiseassessmentaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddPractiseAssessmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addcontiuniousassessmentaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddContiuousAssessmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addyearsessionaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddYearSessionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/sessionyear.do" redirect = "true"/>
+        </action>
+
+<action  path="/addsubjectaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddSubjectAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/createsubject.do" redirect = "true"/>
+        </action>
+
+<action  path="/addshowlectureaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddShowLectureAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showlecture.do" redirect = "true"/>
+        </action>
+
+<action  path="/addteacherremarks" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddTeacherRemarkAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createremarks.do" redirect = "true"/>
+        </action>
+
+<action  path="/addblog" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolBlogAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createblog.do" redirect = "true"/>
+        </action>
+
+<action  path="/addtraits" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddBulkTraitsRemarkAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createtraits.do" redirect = "true"/>
+        </action>
+
+<action  path="/classstudent" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.ShowAllStudentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showstudent.do" redirect = "true"/>
+        </action>
+
+<action  path="/studentrep" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.ShowAllStudentSubjectScoreAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showstudentreport.do" redirect = "true"/>
+        </action>
+
+<action  path="/addshowlectureDetailaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddShowLectureDetailAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showlecturedetail.do" redirect = "true"/>
+        </action>
+
+
+        <action  path="/payuser" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.oes.edit.EditClassroomLecturePayAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editpay.do" redirect = "true"/>
+        </action>
+
+                <action  path="/payuseraction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.PayUserAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showlecturedetail.do" redirect = "true"/>
+        </action>
+
+<action  path="/addlectureaction" 
+          name="lessonformlect" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddClassroomLectureAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/lecture.do" redirect = "true"/>
+        </action>
+
+<action  path="/addlecturechataction" 
+          name="lessonformlect" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddClassroomLectureChatAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showlecturedetail.do" redirect = "true"/>
+        </action>
+
+<action  path="/addmobilelectureaction" 
+          name="lessonformlect" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddMobileClassroomLectureAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/lecture.do" redirect = "true"/>
+        </action>
+
+<action  path="/addshowlecturereportction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.QueryDetailSchoolClassroomReportAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/showlecturedetail.do" redirect = "true"/>
+        </action>
+
+     <action  path="/addnotelink1" 
+          name="lessonformlect" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddClassroomNoteOntologyAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createlectureai.do" redirect = "true"/>
+        </action>
+
+        <action  path="/addsubjectheadaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSubjectHeadAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createsubjecth.do" redirect = "true"/>
+        </action>
+         <action  path="/addbulksubjectheadaction" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddBulkSubjectHeadAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createsubjecth.do" redirect = "true"/>
+        </action>
+
+<action  path="/addtermaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddTermAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/createterm.do" redirect = "true"/>
+        </action>
+
+<action  path="/addattendanceaction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddAttendanceAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/viewreportsheet" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOESBulkReportSessionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/viewpersonalreportsheet.do" redirect = "true"/>
+            <forward name="notregister" path="/gview.do" redirect = "true"/>
+        </action>
+
+<action  path="/addreportsheetbulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOESBulkCumulativeReportSheetAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+<action  path="/addquestbulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.question.controller.AddFrameworkQuestionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addquestionindividually" 
+          name="qform" 
+          validate="false"  
+          
+          type="com.hremsoft.question.controller.AddSchoolAssignmentQuestionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createquestion.do" redirect = "true"/>
+        </action>
+
+<action  path="/addbulkquestion12" 
+          name="qform" 
+          validate="false"  
+          type="com.hremsoft.question.controller.AddSchoolFrameworkQuestionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createquestion.do" redirect = "true"/>
+        </action>
+
+<action  path="/addschemebulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddCalenderSchemeAction"
+          scope= "session"
+          input="/scheme.jsp">
+            
+            
+            <forward name="success" path="/scheme.do" redirect = "true"/>
+        </action>
+
+<action  path="/addeventbulk" 
+          name="pinform" 
+          validate="false" 
+          
+          type="com.hremsoft.school.features.AddCalenderEventAction"
+          scope= "session"
+          input="/calender.jsp">
+            
+            
+            <forward name="success" path="/calender.do" redirect = "true"/>
+        </action>
+
+<action  path="/adduserbulk" 
+          name="userFormNew1" 
+          validate="false" 
+          
+          type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkInternalBulkChurchExpressGeneralNCommonAction"
+          scope= "session"
+          input="/calender.jsp">
+            
+            
+            <forward name="success" path="/createstudent.do" redirect = "true"/>
+        </action>
+
+<action  path="/updatecommunication" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddShowCommunicationAction"
+          scope= "session"
+          input="/communicationbook.jsp">
+            
+            
+            <forward name="success" path="/communicationupdate2.do" redirect = "true"/>
+        </action>
+
+<action  path="/addcommunicationbookupdate" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddCommunicationBookUpdateAction"
+          scope= "session"
+          input="/communication.jsp">
+            
+            
+            <forward name="success" path="/communicationupdate2.do" redirect = "true"/>
+        </action>
+<action  path="/addcommunicationbook" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddCommunicationBookAction"
+          scope= "session"
+          input="/communication.jsp">
+            
+            
+            <forward name="success" path="/communication.do" redirect = "true"/>
+        </action>
+
+<action  path="/addstudentrequest" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddRequestAction"
+          scope= "session"
+          input="/studentrequest.jsp">
+            
+            
+            <forward name="success" path="/leave.do" redirect = "true"/>
+        </action>
+
+<action  path="/addim" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddIssueAction"
+          scope= "session"
+          input="/issue.jsp">
+            
+            
+            <forward name="success" path="/im.do" redirect = "true"/>
+        </action>
+
+   <action
+                path="/checkschoolup" 
+                name="userFormNew1" scope ="session" 
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.school.features.AddShowSchoolAvailableAction"
+
+                unknown ="false" validate="true">
+
+                <forward name="success" path="/createschoolout.do" redirect = "true"/>
+            </action>
+
+<action  path="/addcm" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddCallLogAction"
+          scope= "session"
+          input="/issue.jsp">
+            
+            
+            <forward name="success" path="/cm.do" redirect = "true"/>
+        </action>
+
+<action  path="/addexcursion" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddExcursionAction"
+          scope= "session"
+          input="/communication.jsp">
+            
+            
+            <forward name="success" path="/excursion.do" redirect = "true"/>
+        </action>
+
+
+
+       <action  path="/iotehm" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolHealthTempAction"
+          scope= "session"
+          input="/health.jsp">
+            
+            
+           <forward name="success" path="/health1.do" redirect = "true"/>
+        </action>
+
+   
+
+<action  path="/addhealth" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolHealthAction"
+          scope= "session"
+          input="/health.jsp">
+            
+            
+            <forward name="success" path="/health.do" redirect = "true"/>
+        </action>
+
+<action  path="/addlecture" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddClassroomLectureAction"
+          scope= "session"
+          input="/lecture.jsp">
+            
+            
+            <forward name="success" path="/lecture.do" redirect = "true"/>
+        </action>
+
+<action  path="/addtransportation" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddTransportationAction"
+          scope= "session"
+          input="/transportation.jsp">
+            
+            
+            <forward name="success" path="/transportation.do" redirect = "true"/>
+        </action>
+
+<action  path="/addquestsubjbulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.question.controller.AddSubjectFrameworkQuestionAction1"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addbookupload" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOESBookLibraryModuleAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addjournal" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddEJournalAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/ejournal.do" redirect = "true"/>
+        </action>
+
+<action  path="/addservice" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddServiceAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createservice.do" redirect = "true"/>
+        </action>
+
+<action  path="/addinvoice" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddInvoiceAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createinvoice.do" redirect = "true"/>
+        </action>
+
+<action  path="/changecomment" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.collaboration.ShowCollaborationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/collaborate.do" redirect = "true"/>
+        </action>
+
+
+<action  path="/addcollaborate" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.collaboration.AddCollaborationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/collaborate.do" redirect = "true"/>
+        </action>
+
+<action  path="/addassignment" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolAssignmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createassignment.do" redirect = "true"/>
+        </action>
+
+<action  path="/addtest" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolAssignmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createtest.do" redirect = "true"/>
+        </action>
+
+<action  path="/addexams" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolAssignmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createtest.do" redirect = "true"/>
+        </action>
+<action  path="/editaddassignment" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.EditSchoolAssignmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createtest.do" redirect = "true"/>
+        </action>
+
+<action  path="/edituserstatus" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.EditSchoolUserAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createstudent.do" redirect = "true"/>
+        </action>
+
+        <action  path="/editproductdetail" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.oes.web.AddShowProductAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="update" path="/editproductinfo.do" redirect = "true"/>
+        </action>
+
+<action  path="/edituser" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.ee"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createeditstudent.do" redirect = "true"/>
+        </action>
+
+
+
+
+<action  path="/aiontology1" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.semanticweb.InitiateOntologyAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/schemeview.do" redirect = "true"/>
+        </action>
+
+<action  path="/addassignmentreport" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.features.AddSchoolAssignmentReportAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/submitassignment.do" redirect = "true"/>
+        </action>
+
+<action  path="/addtopic" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.collaboration.AddTopicAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/collaborate.do" redirect = "true"/>
+        </action>
+
+<action  path="/addlpo" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddLPOAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createlpo.do" redirect = "true"/>
+        </action>
+
+<action  path="/addsales" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddSalesAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createsales.do" redirect = "true"/>
+        </action>
+
+<action  path="/addexpenditure" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddExpenditureAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createexpenditure.do" redirect = "true"/>
+        </action>
+
+<action  path="/addincome" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddIncomeAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createincome.do" redirect = "true"/>
+        </action>
+
+<action  path="/addcategory" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddCategoryAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createcategory.do" redirect = "true"/>
+        </action>
+
+<action  path="/additem" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddItemAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createitem.do" redirect = "true"/>
+        </action>
+
+<action  path="/addrequisition" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.invoice.AddItemRequisitionAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/createrequisition.do" redirect = "true"/>
+        </action>
+
+<action  path="/addbooksearch" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.question.controller.AddSubjectFrameworkQuestionAction1"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="registered" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addcontbulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOESBulkContinousAssessmentAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addexambulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOESBulkExaminationAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addclassbulk" 
+          name="pinform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddOESBulkClassTypeModuleAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+<action  path="/addaraction" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddARSchoolAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/dashboard.do" redirect = "true"/>
+        </action>
+
+
+ 
+<action  path="/updateroleuser" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.UpdateUserRoleAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/newuserupdate.do" redirect = "true"/>
+        </action>
+<action  path="/addreferuseraction" 
+          name="answerquery" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.AddReferOESAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/referuser.do" redirect = "true"/>
+        </action>
+
+<action  path="/storepayment" 
+          name="lessonform" 
+          validate="false"  
+          
+          type="com.hremsoft.school.AddPaymentInfoAction"
+          scope= "session"
+          input="/dashboard.jsp">
+            
+            
+            <forward name="success" path="/gview.do" redirect = "true"/>
+        </action>
+
+
+           <action 
+            path="/euser"
+            name="userFormNew1" scope ="session"
+            input ="/WEB-INF/item/FrameworkLogin.jsp"
+            type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.UpdateUserCommonAction"
+            unknown ="false" validate="true">
+  
+            <forward name="success" path="/choosestyle.do" redirect = "true"/>
+        </action> 
+
+
+          
+
+
+
+		<action  path="/userupdate" 
+          name="userFormNew1" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.ShowUserListAction"
+          scope= "session"
+          input="/listresult.jsp">
+             
+            
+            <forward name="update" path="/userupdate1.do" redirect = "true"/>
+        </action>
+
+
+ <action  path="/report"  
+        name="userFormNew1" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.SMSReportAction"
+        scope= "session"
+        input="/listresult.jsp"> 
+            
+
+           <forward name="update" path="/locals.do" redirect = "true"/>
+       </action>
+      <action  path="/smsregister" 
+        name="userFormNew1" 
+        validate="false"  
+
+        type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.SMSRegisterAction"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="update" path="/locals.do" redirect = "true"/>
+       </action>
+
+      <action  path="/mobileprofileregister" 
+        name="userFormNew1" 
+        validate="false"  
+
+        type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.RegisterMobileProfileAction"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="update" path="/locals.do" redirect = "true"/>
+       </action>
+
+  <action  path="/storesoftuser" 
+          name="userFormNew1" 
+          validate="false"  
+          
+          type="com.hremsoft.cgfns.nurse.controller.StoreSoftwareUserAction"
+          scope= "session"
+          input="/choosestyle12.jsp">
+            
+            
+            <forward name="update" path="/rsofthome.do" redirect = "true"/>
+        </action>
+
+ <action  path="/loginmobileprofile" 
+        name="frameworkLoginGForm" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QueryMobile1Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="userjson" path="/locals.do" redirect = "true"/> 
+       </action>
+
+<action  path="/mobileloginprofile" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QueryMobile1Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+
+<action  path="/mobiletopics" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobile1Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+
+<action  path="/mobilequestions" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobile1Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/mobilesubjects" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsSubjectsMobile1Action1"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/mobilelessonsubjects" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobileCEAction"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/mobilejlessonsubjects" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobile2Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/mobileslessonsubjects" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobile1Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/mobileulessonsubjects" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobileAction"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+
+<action  path="/mobileblessonsubjects" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsMobileBAAction"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/receivescore" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.BBSReceiveMobileAction1"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="registered" path="/locals.do" redirect = "true"/>
+       </action>
+
+
+<action  path="/mobilesubjectsquestion" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsSubjectBBSQuestionsMobile1Action11"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+<action  path="/mobileosubjectsquestion" 
+        name="answerquery" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QTopicsQuestionsMobile1Action"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+
+       <action  path="/mobileprofileactivate" 
+        name="answerquestion1" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.QueryGeneralMobilePinAction1"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="success" path="/locals.do" redirect = "true"/>
+       </action>
+        
+         <action  path="/showlocal" 
+        name="userFormNew1" 
+        validate="false"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowLocalAction"
+        scope= "session"
+        input="/listresult.jsp">
+            
+
+           <forward name="update" path="/local.do" redirect = "true"/>
+       </action>
+                
+      <action  path="/aboutquerynow" 
+        name="answerquestion" 
+        validate="true"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowListQuestionAction2"
+        scope= "session">
+            
+
+           <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+
+       </action> 
+
+      <action  path="/daboutquerynow" 
+        name="answerquestion" 
+        validate="true"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowListQuestionAction2"
+        scope= "session">
+            
+
+           <forward name="updatelist" path="/dquestion.do" redirect = "true"/>
+
+
+       </action>
+       
+       
+      <action  path="/aboutquerynow12" 
+        name="answerquestion" 
+        validate="true"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowListQuestionAction1"
+        scope= "session">
+            
+
+           <forward name="updatelist" path="/question1.do" redirect = "true"/>
+
+       </action>
+
+<action  path="/daboutquerynow12" 
+        name="answerquestion" 
+        validate="true"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowListQuestionAction1"
+        scope= "session">
+            
+
+           <forward name="updatelist" path="/dquestion1.do" redirect = "true"/>
+
+       </action>
+
+
+ <action  path="/aboutquerynow19" 
+        name="answerquestion" 
+        validate="true"  
+
+        type="com.hremsoft.cgfns.nurse.controller.ShowListQuestionAction1"
+        scope= "session">
+            
+
+           <forward name="updatelist" path="/question1111.do" redirect = "true"/>
+
+       </action>
+
+
+     <action  path="/commentcontactdetail"
+        name="commentform"
+        type="com.hremsoft.comments.controller.AddCommentOESContactAction4"
+        scope= "session"
+        input="/comment/comment.jsp">
+            
+
+           <forward name="registered" path="/choosestyle111.do" redirect = "true"/>
+           <forward name="notregistered" path="/notregister.do" redirect = "true"/>
+           <forward name="alreadyregistered" path="/already.do" redirect = "true"/>
+           <forward name="contentisnull" path="/notregister.do" redirect = "true"/>
+       </action> 
+
+<action  path="/pinnumbera2" 
+        name="answerquestion1" 
+        validate="false"  
+        type="com.hremsoft.cgfns.nurse.controller.QueryGeneralPinAction1"
+        scope= "session"
+        input="/pinnumber.jsp">
+        <forward name="success" path="/choosesystem.do" redirect = "true"/>
+        <forward name="retry" path="/redirect.do" redirect = "true"/>
+        <forward name="retrywithreasons" path="/view.do" redirect = "true"/>
+        <forward name="retrylimits" path="/expirelimits.do" redirect = "true"/>
+        <forward name="personal" path="/homejamb.do" redirect = "true"/>
+
+        <forward name="successexpired"  path="/viewexpired.do" redirect = "true"/>
+       </action>
+
+
+      
+
+        <action  path="/pinnumbermobile"  
+        name="answerquestion1" 
+        validate="false"  
+        type="com.hremsoft.cgfns.nurse.controller.QueryMobileAction"
+        scope= "session"
+        input="/pinnumber.jsp">
+        <forward name="success" path="/login.do" redirect = "true"/>
+        <forward name="retry" path="/expire.do" redirect = "true"/>
+        <forward name="retrywithreasons" path="/view.do" redirect = "true"/>
+        <forward name="retrylimits" path="/expirelimits.do" redirect = "true"/>
+        <forward name="personal" path="/homejamb.do" redirect = "true"/>
+
+        <forward name="successexpired"  path="/viewexpired.do" redirect = "true"/>
+       </action>
+
+
+      <action  path="/specifysortquestions" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListSortQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+       
+       </action> 
+
+       <action  path="/sortquestions" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.SortQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/dquestion1.do" redirect = "true"/>
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action>
+
+        <action  path="/specifyrandomsortquestions" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListRandomSortQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+       
+       <action  path="/specifyquestionsUEE" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction12"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+                 <forward name="error" path="/noquestion.do" redirect = "true"/>
+        <forward name="updatelist" path="/question1.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+                 <forward name="login" path="/view.do" redirect = "true"/>
+        <forward name="updatelist" path="/question1.do" redirect = "true"/>
+
+       </action> 
+
+
+<action  path="/specifyquestions1" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+
+<action  path="/caspecifyquestions1" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListSubjectQuestionAction11"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/cainstruction1.do" redirect = "true"/>
+        <forward name="updatelist" path="/cainstruction1.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+
+<action  path="/caspecifyquestions2" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListSubjectQuestionAction11"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/cainstruction1.do" redirect = "true"/>
+        <forward name="updatelist" path="/cainstruction1.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+
+<action  path="/caspecifyquestions3" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListSubjectQuestionAction11"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/cainstruction1.do" redirect = "true"/>
+        <forward name="updatelist" path="/cainstruction1.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions2" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions3" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions4" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions5" 
+        name="answerquestion2"  
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action> 
+<action  path="/specifyquestions6" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action> 
+<action  path="/specifyquestions7" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions8" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action> 
+<action  path="/specifyquestions9" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions10" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action> 
+
+<action  path="/specifyquestions11" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action>  
+
+ <action  path="/specifyquestions12" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+      
+<action  path="/specifyquestions13" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action>
+
+<action  path="/specifyquestions14" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionAction1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action>
+
+
+      <action  path="/specifyquestions1" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions2" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions3" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions4" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions5" 
+        name="answerquestion2"  
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action> 
+<action  path="/specifyquestions6" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+        
+       </action> 
+<action  path="/specifyquestions7" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+
+                 <forward name="login" path="/view.do" redirect = "true"/>
+
+       </action> 
+<action  path="/specifyquestions8" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+        <forward name="updatelist" path="/question.do" redirect = "true"/>
+         <forward name="login" path="/view.do" redirect = "true"/>
+
+              
+       </action>  
+
+            <action path="/question" type="com.hremsoft.cgfns.nurse.controller.MainCgfnsAction2016"
+               scope="session"
+               input="/mainindex.jsp"
+               name="answerquestion"
+                unknown="false" validate="true">
+                    
+
+               <forward    name="home"    path="/updated.do" redirect = "true"/>
+               <forward    name="default"    path="/gview.do" redirect = "true"/>
+               <forward    name=""    path="/view.do" redirect = "true"/>
+                      
+           </action>
+
+<action  path="/specifyquestions9" 
+        name="answerquestion2" 
+        validate="false"  
+        type="com.hremsoft.cgfns.controller.ListQuestionActionE1"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/question1.do" redirect = "true"/>
+</action>
+             <action
+               path="/checkkindofquestion11" type="com.hremsoft.cgfns.nurse.controller.MainCgfnsAction219"
+               scope="session"
+               input="/mainindex.jsp"
+               name="answerquestion3"
+               unknown="false" validate="true">
+
+
+               <forward    name="home"    path="/question112.do" redirect = "true"/>
+                      
+           </action>
+             
+             
+          
+               
+              
+        
+
+
+
+
+           <action
+               path="/frameworklogin11a" 
+               type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkChurchGNLoginAction2"
+               name="frameworkLoginGForm" scope="session"
+               input="/FrameworkLogin.jsp"
+               unknown="false" validate="true">
+  
+
+               <forward    name="question"   path="/question.do" redirect = "true"/>
+               <forward    name="NotLoggedIn"    path="/user.do" redirect = "true"/>
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="ueehome"   path="/rhome.do" redirect = "true"/>
+               <forward    name="utmehome"   path="/rutmehome.do" redirect = "true"/>
+               <forward    name="mschome"   path="/rmhome.do" redirect = "true"/>
+
+               <forward    name="olevelhome"   path="/rolevelhome.do" redirect = "true"/>
+               <forward    name="jsshome"   path="/rjsshome.do" redirect = "true"/>
+               <forward    name="ubehome"   path="/rubehome.do" redirect = "true"/>
+               <forward    name="wrongbundle"   path="/choosesystem.do" redirect = "true"/>
+               <forward    name="notregister"   path="/relogin.do" redirect = "true"/>
+
+               <forward    name="Login"   path="/relogin.do" redirect = "true"/>
+ 
+               <forward    name="Loginube"   path="/reloginube.do" redirect = "true"/>
+                <forward    name="pinagain"   path="/redirect1.do" redirect = "true"/>      
+
+                   <forward    name="pinagain1"   path="/redirect1.do" redirect = "true"/>              
+
+
+              </action>
+
+           
+              
+           
+              
+            
+            <action
+                path="/user"
+                name="userForm1" scope ="request"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.FrameworkChurchCommonAction"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/gview.do" redirect = "true"/>
+            </action>
+               
+
+              <action
+                path="/usera" 
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkChurchExpressGeneralNCommonAction"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/redirect.do" redirect = "true"/>
+                <forward name="trial" path="/trial.do" redirect = "true"/>
+            </action>
+
+
+              <action
+                path="/mobileusera" 
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkChurchMobileGeneralNCommonAction"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/redirect.do" redirect = "true"/>
+                <forward name="trial" path="/trial.do" redirect = "true"/>
+            </action>
+
+
+
+
+             <action
+                path="/usera2er" 
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkERGeneralNCommonAction1"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/gview.do" redirect = "true"/>
+                <forward name="trial" path="/trial.do" redirect = "true"/>
+            </action>
+
+            <action
+                path="/oesadmin" 
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkInternalChurchExpressGeneralNCommonAction"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/createstudent.do" redirect = "true"/>
+            </action>
+
+
+            <action 
+                path="/oesadminuser" 
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction1.FrameworkInternalSchoolChurchExpressGeneralNCommonAction"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/> 
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/successreg.do" redirect = "true"/>
+            </action>
+
+
+
+               <action
+                path="/checkuserup" 
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.school.features.AddShowUserAvailableAction"
+
+                unknown ="false" validate="true">
+
+                <forward name="success" path="/createstudent.do" redirect = "true"/>
+            </action>
+
+              <action
+                path="/userInvitees"
+                name="userForm1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.FrameworkChurchCommonAction"
+
+                unknown ="false" validate="true">
+
+               
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/home.do" redirect = "true"/>
+            </action>
+
+<action  path="/invitee"
+        name="invitee"
+        validate="true"
+
+        type="com.hremsoft.cgfns.nurse.controller.InviteeQuestionAction"
+        scope= "session">
+
+
+           <forward name="success" path="/home.do" redirect = "true"/>
+           <forward name="retry" path="/register.do" redirect = "true"/>
+
+
+
+       </action> 
+
+
+		<action  path="/uploadpic" 
+        name="userFormNew1" 
+        validate="false"  
+        type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.UpdateUserPicAction"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/choosestyle.do" redirect = "true"/>
+        
+       </action>
+
+
+	<action  path="/chat" 
+        name="frameworkLoginGForm" 
+        validate="false"  
+        type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.UserChatAction"
+        scope= "session"
+        input="/home.jsp">
+        <forward name="success" path="/choosestyle.do" redirect = "true"/>
+        
+       </action>
+
+	        <action  path="/out" 
+        name="answerquestion1" 
+        validate="false"  
+        type="com.hremsoft.cgfns.nurse.controller.LogoutNAction"
+        scope= "session"
+        input="/html/portlet/home.jsp">
+        <forward name="success" path="/gview.do" redirect = "true"/>
+        
+       </action>
+
+
+<action
+                path="/userca"
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.frameworkbusinesslogic.frameworkportletcontroller.frameworkaction.FrameworkChurchExpressGeneralNCCommonAction"
+
+                unknown ="false" validate="true">
+ 
+               
+               <forward    name="existingusername"    path="/existing.do" redirect = "true"/>
+               <forward    name="emptypage"    path="/emptypage.do" redirect = "true"/>
+                <forward name="success" path="/choosesystem.do" redirect = "true"/>
+                <forward name="register1" path="/register.do" redirect = "true"/>
+
+            </action>
+
+
+
+<action
+                path="/groupa1"
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.AddGroupResolveAction"
+
+                unknown ="false" validate="false">
+ 
+            
+    <forward name="success" path="/choosesystem.do" redirect = "true"/>
+            </action>
+
+<action
+                path="/picturevalue"
+                name="pinform" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/picture.jsp"
+                type="com.hremsoft.oes.AddAlumnPictureAction"
+
+                unknown ="false" validate="false">
+       
+   <forward name="login" path="/gview.do" redirect = "true"/>
+        
+    <forward name="success" path="/choosesystem.do" redirect = "true"/>
+            </action>
+
+<action
+                path="/projs"
+                name="pinform" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.AddAlumnProjectAction"
+
+                unknown ="false" validate="false">
+
+            
+    <forward name="success" path="/choosesystem.do" redirect = "true"/>
+            </action>
+
+<action
+                path="/events"
+                name="pinform" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.AddAlumnProjectAction"
+
+                unknown ="false" validate="false">
+
+            
+    <forward name="success" path="/choosesystem.do" redirect = "true"/>
+            </action> 
+
+
+<action
+                path="/addyear"
+                name="pinform" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.AddAlumnYearAction"
+
+                unknown ="false" validate="false">
+ 
+            
+    <forward name="success" path="/choosesystem.do" redirect = "true"/>
+            </action>
+
+
+<action
+                path="/reccomment"
+                name="pinform" scope ="session" 
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.AddCommentResolveAction"
+
+                unknown ="false" validate="false">
+  
+            
+    <forward name="success" path="/choosesystem.do" redirect = "true"/>
+            </action>
+
+
+
+
+             <action
+                path="/searchuser"
+                name="userFormNew1" scope ="session"
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.QueryUserAction"
+                unknown ="false" validate="false">
+    
+
+            
+                <forward name="success" path="/choosestyle" redirect = "true"/>
+            </action>
+
+
+<action
+                path="/reccomment"
+                name="pinform" scope ="session" 
+                input ="/WEB-INF/hremsoftcgfns/FrameworkLogin.jsp"
+                type="com.hremsoft.oes.AddCommentResolveAction"
+
+                unknown ="false" validate="false">
+      
+            
+               <forward name="success" path="/choosestyle" redirect = "true"/>
+               </action>
+
+
+
+<action  path="/editsubjecthead" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditSubjectHeadAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/subjectheadedit.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editsubjectheadaction" 
+        name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowSubjectHeadAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/subjectheadh.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editprogramme" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditProgrammeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/programmeedit.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editprogrammeaction" 
+          name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowProgrammeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createprogramme.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/editschool" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditSchoolAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/schooledit.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editschoolaction" 
+          name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowSchoolAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createschool.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editcollege" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditCollegeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/collegeedit.do" redirect = "true"/>
+        
+       </action>
+
+       <action  path="/editcollegeaction" 
+          name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowCollegeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createcollege.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editdepartment" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditDepartmentAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/departmentedit.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editdepartmentaction" 
+          name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowDepartmentAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createdepartment.do" redirect = "true"/>
+        
+       </action>
+
+  <action  path="/editsubjectheadaction" 
+        name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowSubjectHeadAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsubjecth.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deletecollege" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteCollegeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createcollege.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteschool" 
+        name="userForm1"     
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteSchoolAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/newschoolwork.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletedepartment" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteDepartmentAction"
+        scope= "session" 
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createdepartment.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteprogramme" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteProgrammeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createprogramme.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletecomment" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.DeleteCommentAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/choosestyle" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteincome" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteIncomeAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createincome.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deletecollaborate" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteCollaborateAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/collaborate.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletesales" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteSalesAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsales.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletelpo" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteLPOAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createlpo.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteexpenditure" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteExpenditureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createexpenditure.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteitem" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteItemAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createitem.do" redirect = "true"/>
+         
+       </action>
+
+<action  path="/deleterole" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteRoleAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createrole.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deletesubject" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteSubjectAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsubject.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletebulkscheme" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteBulkSubjectAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsubject.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletebulklecture" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteBulklectureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/lecture.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deletesubjecthead" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteSubjectHeadAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsubjecth.do" redirect = "true"/>
+        
+       </action>
+
+
+
+<action  path="/deletecategory" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteCategoryAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createcategory.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteservice" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteServiceAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createservice.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteitemrequisition" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteItemRequisitionAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createitemrequisition.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deletepinadmin" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeletePinAdminAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/addpin.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteassignment" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteAssignmentAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/reviewassignment.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editsubject" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditSubjectAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/subjectedit.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/editsubjectactionvalue" 
+        name="lessonform" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowSubjectAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsubject.do" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/editassignment" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditAssignmentAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/assignmentedit.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deletesubject" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteSubjectAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/createsubject.do" redirect = "true"/>
+        
+       </action>
+<action  path="/deletelecture" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteClassroomLectureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/lecture.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deletelecturenote" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteClassroomLectureNoteAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/lecture.do" redirect = "true"/>
+        
+       </action>
+<action  path="/editlecture" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.edit.EditClassroomLectureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/lectureedit.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editlectureaction" 
+          name="lessonformlect" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowClassroomLectureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/lecture.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/editsubjectaction" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.editaction.EditNowSubjectLectureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/scheme.do" redirect = "true"/>
+        
+       </action>
+
+
+
+<action  path="/submiteditlecture" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.SubmitEditClassroomLectureAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/lecture.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/sendmessageme" 
+        name="commentform" 
+        validate="false"  
+        type="com.hremsoft.oes.controller.AddSendMessageAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="registered" path="/choosestyle" redirect = "true"/>
+        
+       </action>
+
+
+<action  path="/deleteuser" 
+        name="userForm1" 
+        validate="false"  
+        type="com.hremsoft.oes.delete.DeleteUsersAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="update" path="/account.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteyear" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.DeleteYearAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/year.do" redirect = "true"/>
+        
+       </action>
+
+<action  path="/deleteevent" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.DeleteEventAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/choosestyle" redirect = "true"/>
+        
+       </action>
+
+ <action  path="/chatserver" 
+        name="pinform" 
+        validate="false"  
+        type="com.hremsoft.oes.ChatServerAction"
+        scope= "session"
+        input="/leadership/home.jsp">
+
+        <forward name="success" path="/choosestyle" redirect = "true"/>
+        
+       </action>
+    </action-mappings>
+    
+    <controller processorClass="org.apache.struts.tiles.TilesRequestProcessor"/>
+
+    <message-resources parameter="com/myapp/struts/ApplicationResource"/>    
+    
+    <!-- ========================= Tiles plugin ===============================-->
+    <!--
+    This plugin initialize Tiles definition factory. This later can takes some
+    parameters explained here after. The plugin first read parameters from
+    web.xml, thenoverload them with parameters defined here. All parameters
+    are optional.
+    The plugin should be declared in each struts-config file.
+    - definitions-config: (optional)
+    Specify configuration file names. There can be several comma
+    separated file names (default: ?? )
+    - moduleAware: (optional - struts1.1)
+    Specify if the Tiles definition factory is module aware. If true
+    (default), there will be one factory for each Struts module.
+    If false, there will be one common factory for all module. In this
+    later case, it is still needed to declare one plugin per module.
+    The factory will be initialized with parameters found in the first
+    initialized plugin (generally the one associated with the default
+    module).
+    true : One factory per module. (default)
+    false : one single shared factory for all modules
+    - definitions-parser-validate: (optional)
+    Specify if xml parser should validate the Tiles configuration file.
+    true : validate. DTD should be specified in file header (default)
+    false : no validation
+
+    Paths found in Tiles definitions are relative to the main context.
+    -->
+    <plug-in className="org.apache.struts.tiles.TilesPlugin" >
+        <set-property property="definitions-config" value="/WEB-INF/tiles-defs.xml" />      
+        <set-property property="moduleAware" value="true" />
+    </plug-in>
+    
+    <!-- ========================= Validator plugin ================================= -->
+    <plug-in className="org.apache.struts.validator.ValidatorPlugIn">
+        <set-property
+            property="pathnames"
+            value="/WEB-INF/validator-rules.xml,/WEB-INF/validation.xml"/>
+    </plug-in>
+  
+</struts-config>

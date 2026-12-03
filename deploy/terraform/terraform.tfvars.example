@@ -1,0 +1,8 @@
+kubeconfig_path = "/path/to/k3s.yaml"
+image            = "ghcr.io/OWNER/REPO:latest"
+public_ip        = "74.50.53.153"
+hostname         = "oes.com.ng"
+host_port        = 8080
+replicas         = 1
+ghcr_username    = ""
+ghcr_token       = ""
